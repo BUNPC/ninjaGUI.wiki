@@ -1,6 +1,6 @@
 The following flow chart details the startup procedure for ninjaGUI.
 
-![ninjaGUI program flow](![image (3)](https://user-images.githubusercontent.com/43629209/88597322-ff666980-d034-11ea-8e97-67c1ca11c812.png))
+![image (3)](https://user-images.githubusercontent.com/43629209/88597322-ff666980-d034-11ea-8e97-67c1ca11c812.png)
 
 ninjaGUI is started by typing the ninjaGUI command. For the current version, the command can be run by itself or adding a single argument in the form of the name of a .cfg file. If no .cfg file is provided as an argument, a browse dialog will appear to request the user to provide a .cfg file. If the user does not provide a .cfg file (by canceling) or if the .cfg file provided as an argument is invalid, a hardware configuration dialog will load instead. Said dialog will prompt the user to introduce the parameters necessary to create a new .cfg file. The program will terminate if the user is unsuccessful in providing or creating a valid .cfg file. 
 
