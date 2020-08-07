@@ -1,1 +1,1 @@
-Placeholder.
+The bulk of the program happens inside the 'acquisitionFunction' callback. This function is normally called when the "Start" button is pressed.
