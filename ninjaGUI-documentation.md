@@ -3,3 +3,7 @@ ninjaGUI is developed in Matlab, and it aims to translate the same basic user ex
 The app is designed to be used with our serial fNIRS hardware, and we have currently implemented compatibility with two types of devices (the wearable ninjaNIRS, and the silicon photo-multiplier based NIRS1k). For this reason, upon initialization the GUI needs to set the environment (serial functions, enabled GUI functions) before running. This is achieved with a hardware configuration file. After that, the user selects a file containing the probe design for the experiment. The detailed startup workflow is described [here](https://github.com/BUNPC/ninjaGUI/wiki/ninjaGUI-startup-flow-chart).
 
 After that, the program is ready to make measurements, as described in this [brief user manual](https://github.com/BUNPC/ninjaGUI/wiki/ninjaGUI-user-manual). The flow when the acquisition is active is described [here](https://github.com/BUNPC/ninjaGUI/wiki/ninjaGUI-acquisition-loop).
+
+* [Specification of thhe .cfg file](https://github.com/BUNPC/ninjaGUI/wiki/.cfg-file)
+* [The setEnv script](https://github.com/BUNPC/ninjaGUI/wiki/setEnv.m)
+* [Specification of the .nsd file](https://github.com/BUNPC/ninjaGUI/wiki/.nSD-files)
