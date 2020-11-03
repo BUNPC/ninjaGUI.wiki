@@ -35,6 +35,15 @@ This panel is used to control the state of the light sources. By pressing the "A
 
 Detectors panel
 
-![detectors](https://user-images.githubusercontent.com/43629209/98013534-7b0c4b00-1dc8-11eb-9781-bb43288da0ba.png)
+![detectors](https://user-images.githubusercontent.com/43629209/98014285-6ed4bd80-1dc9-11eb-850b-a16b5677e452.png)
 
-This panel is used to control the gain of the detectors and check their saturation status (if compatible). If the detector gain is not controllable (as in ninjaNIRS, displayed), the controls for the gain control do not appear.
+This panel is used to control the gain of the detectors and check their saturation status (if compatible). If the detector gain is not controllable (as in ninjaNIRS, displayed), the controls for the gain control do not appear. The "Rate" control sets the sampling rate of the acquisition if it's controllable.
+
+
+![others](https://user-images.githubusercontent.com/43629209/98014443-a6436a00-1dc9-11eb-9b6f-2b62d897a337.png)
+
+Stim mark: this button generates a manual stimulus mark at the time the button is pressed. Generally stim marks are best if generated automatically by the task presenting computer as an electrical signal recorded as an auxiliary channel, but the stim mark button can be used if necessary.
+
+Start/Stop button: this button starts or stops the acquisition of the data.
+
+Auxiliaries panel: this button is used to control which auxiliaries to display. They are color-coded according to the font color of the labels.
