@@ -26,3 +26,10 @@ The "display type" options decide the units of the plot. "dB" is the raw intensi
 The "wavelength display" box shows the wavelengths being captured with the system. By default, we plot all wavelengths. We can click on one of the wavelengths to plot just that one. If we want to display multiple wavelengths, we need to press on the additional ones while holding the "Shift" key on the keyboard.
 The "Plot data" checkmark determines if the data is plotted in real time. If unchecked. No plot will be produced (the data is still recorded normally). This option is mainly used if we want to optimize the performance of the app, especially for applications where precise timing is required (for example, when synchronizing EEG and fNIRS data is necessary).
 
+Sources panel
+
+![sources](https://user-images.githubusercontent.com/43629209/98012373-0684dc80-1dc7-11eb-8428-873a936b4e3d.png)
+
+This panel is used to control the state of the light sources. By pressing the "All On/Off" you toggle the state of all sources at the same time (when activated, it makes all sources to be ON, when deactivated it turns OFF all the sources). If we instead press one of the numbers, it will toggle all wavelengths in that particular optode only (activated: all wavelengths on; deactivated: all wavelengths off). Or, by pressing one of the buttons labeled with the wavelength (in nm), that particular wavelength of the source is toggled. If the intensity level of a light source is predetermined (as in ninjaNIRS), the controls in this panel will always set the intensity of an ON source. This means that if an optode is configured as "detector only", the sources in that detector are configured with an intensity of zero; thus, their LEDs won't turn on even when pressing the button. 
+
+
