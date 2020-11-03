@@ -33,3 +33,8 @@ Sources panel
 This panel is used to control the state of the light sources. By pressing the "All On/Off" you toggle the state of all sources at the same time (when activated, it makes all sources to be ON, when deactivated it turns OFF all the sources). If we instead press one of the numbers, it will toggle all wavelengths in that particular optode only (activated: all wavelengths on; deactivated: all wavelengths off). Or, by pressing one of the buttons labeled with the wavelength (in nm), that particular wavelength of the source is toggled. If the intensity level of a light source is predetermined (as in ninjaNIRS), the controls in this panel will always set the intensity of an ON source. This means that if an optode is configured as "detector only", the sources in that detector are configured with an intensity of zero; thus, their LEDs won't turn on even when pressing the button. 
 
 
+Detectors panel
+
+![detectors](https://user-images.githubusercontent.com/43629209/98013534-7b0c4b00-1dc8-11eb-9781-bb43288da0ba.png)
+
+This panel is used to control the gain of the detectors and check their saturation status (if compatible). If the detector gain is not controllable (as in ninjaNIRS, displayed), the controls for the gain control do not appear.
