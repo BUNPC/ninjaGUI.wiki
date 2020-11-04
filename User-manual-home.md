@@ -5,5 +5,5 @@ As with the old CW GUI, it is necessary to specify a probe file in order to perf
 * [Starting ninjaGUI](https://github.com/BUNPC/ninjaGUI/wiki/Starting-ninjaGUI)
 * [Choosing a probe file](https://github.com/BUNPC/ninjaGUI/wiki/Choosing-a-probe-file)
 * [The main ninjaGUI interface](https://github.com/BUNPC/ninjaGUI/wiki/The-main-ninjaGUI-interface)
-* Saving data
+* [Saving data](https://github.com/BUNPC/ninjaGUI/wiki/Saving-data)
 
