@@ -8,7 +8,13 @@ After the .cfg file is created and/or loaded, [the setEnv function](https://gith
 
 After that, a brief communication test is performed. Basically a command requesting the hardware to return its status. If the device fails to show respond, an error or warning will be displayed indicating that, but the program will continue regardless but it will be unlikely to be able to acquire a signal.
 
-After this brief communication test, another browse dialog will load, this time requesting a probe file. Probe files specify where each optode is located on the head, as well as the channels of interest. ninjaGUI is compatible with the probe files generated with [AtlasViewer/SDGUI](https://github.com/BUNPC/AtlasViewer). We also specified a related format, the [.nsd file](https://github.com/BUNPC/ninjaGUI/wiki/.nSD-files). The nSD file specification adds a couple of features not present in the SD file format (for example, frequency selection for the sources). 
+After this brief communication test, another browse dialog will load, this time requesting a probe file. Probe files specify where each optode is located on the head, as well as the channels of interest. ninjaGUI is compatible with the probe files generated with [AtlasViewer/SDGUI](https://github.com/BUNPC/AtlasViewer). We also specified a related format, the [.nsd file](https://github.com/BUNPC/ninjaGUI/wiki/.nSD-files). The nSD file specification adds a couple of features not present in the SD file format (for example, frequency selection for the sources). As there is no GUI to design the nSD files, it is desirable to use regular SD files whenever possible. The following is a list of the different hardware compatible with ninjaGUI (8/24/2021) and their compatibility with probe files:
+
+NIRS1k: Compatible with nSD files. Compatibility with SD files possible but untested.
+ninjaNIRS 2020 (dual optode system): nSD file required.
+ninjaNIRS 2021 (single optode system): SD files are preferred.
+
+The SD2nSD function can be used to convert an SD file to an nSD. It should only be used for ninjaNIRS 2020.
 
 If everything is working correctly at this point, then the labstreaming layer (LSL) library will be initialized. If LSL is not found, a warning indicating this will be displayed, but otherwise the program will continue as normal (but no streaming will happen). 
 
