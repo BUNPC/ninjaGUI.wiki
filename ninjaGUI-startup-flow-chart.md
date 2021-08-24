@@ -8,7 +8,7 @@ After the .cfg file is created and/or loaded, [the setEnv function](https://gith
 
 After that, a brief communication test is performed. Basically a command requesting the hardware to return its status. If the device fails to show respond, an error or warning will be displayed indicating that, but the program will continue regardless but it will be unlikely to be able to acquire a signal.
 
-After this brief communication test, another browse dialog will load, this time requesting a [.nsd file](https://github.com/BUNPC/ninjaGUI/wiki/.nSD-files). The .nsd file specifies the probe design, including the relative location of the sources and detectors and the definition of the fNIRS channels. Do note that the .nsd files are expected to be device-dependent.
+After this brief communication test, another browse dialog will load, this time requesting a probe file. Probe files specify where each optode is located on the head, as well as the channels of interest. ninjaGUI is compatible with the probe files generated with [AtlasViewer/SDGUI](https://github.com/BUNPC/AtlasViewer). We also specified a related format, the [.nsd file](https://github.com/BUNPC/ninjaGUI/wiki/.nSD-files). The nSD file specification adds a couple of features not present in the SD file format (for example, frequency selection for the sources). 
 
 If everything is working correctly at this point, then the labstreaming layer (LSL) library will be initialized. If LSL is not found, a warning indicating this will be displayed, but otherwise the program will continue as normal (but no streaming will happen). 
 
