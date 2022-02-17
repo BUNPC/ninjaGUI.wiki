@@ -4,6 +4,6 @@ The app is designed to be used with our serial fNIRS hardware, and we have curre
 
 After that, the program is ready to make measurements, as described in this [brief user manual](https://github.com/BUNPC/ninjaGUI/wiki/ninjaGUI-user-manual). The flow when the acquisition is active is described [here](https://github.com/BUNPC/ninjaGUI/wiki/ninjaGUI-acquisition-loop).
 
-* [Specification of thhe .cfg file](https://github.com/BUNPC/ninjaGUI/wiki/.cfg-file)
+* [Specification of the .cfg file](https://github.com/BUNPC/ninjaGUI/wiki/.cfg-file)
 * [The setEnv script](https://github.com/BUNPC/ninjaGUI/wiki/setEnv.m)
 * [Specification of the .nsd file](https://github.com/BUNPC/ninjaGUI/wiki/.nSD-files)
