@@ -6,4 +6,5 @@ As with the old CW GUI, it is necessary to specify a probe file in order to perf
 * [Choosing a probe file](https://github.com/BUNPC/ninjaGUI/wiki/Choosing-a-probe-file)
 * [The main ninjaGUI interface](https://github.com/BUNPC/ninjaGUI/wiki/The-main-ninjaGUI-interface)
 * [Saving data](https://github.com/BUNPC/ninjaGUI/wiki/Saving-data)
+* [Real-time data streaming with LSL](https://github.com/BUNPC/ninjaGUI/wiki/Real-time-streaming-with-LSL)
 
