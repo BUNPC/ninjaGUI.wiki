@@ -1,0 +1,1 @@
+ninjaGUI allows real-time streaming of the data acquired by the GUI (fNIRS channels, manual triggers and auxiliaries).
